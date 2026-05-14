@@ -1,0 +1,15 @@
+{
+    "loginData": [
+        {
+            "test": "datatest1",
+            "uname": "Admin",
+            "pass": "admin123"
+        },
+        {
+            "test": "datatest2",
+             "uname": "Admin",
+             "pass": "admin123"
+
+        }
+    ]
+}
